@@ -17,7 +17,7 @@ const skillCategories = [
   },
   {
     title: "Tools & Frameworks",
-    skills: ["Git/GitHub", "Tableau", "MySql", "Claude", "Cursor", "AI-Tools"]
+    skills: ["Git/GitHub", "Tableau", "MySql", "Claude Code", "Cursor", "Figma", "Canva", "SEO"]
   }
 ];
 
