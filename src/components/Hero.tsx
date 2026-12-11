@@ -1,5 +1,5 @@
 import { motion, useMotionValue, useSpring } from 'motion/react';
-import { ArrowRight, Download, Github, Linkedin } from 'lucide-react';
+import { ArrowRight, Download, Github, Linkedin, MapPin } from 'lucide-react';
 import { useState, useEffect, useMemo } from 'react';
 
 // Profile photo. Best practice: put the file in /public (e.g. public/profile.jpg)
@@ -51,11 +51,15 @@ export default function Hero() {
           </h1>
           
           <h2 className="text-2xl md:text-3xl font-medium text-text-secondary">
-            <span className="text-gradient">AI/ML Engineer</span> & Innovator
+            <span className="text-gradient">AI/ML Engineer</span> · MSc AI
           </h2>
           
           <p className="text-lg text-text-secondary max-w-xl leading-relaxed">
             Designing and developing AI systems across NLP, computer vision, and generative AI to solve real-world problems.
+          </p>
+          <p className="flex items-center gap-2 text-sm text-text-secondary">
+            <MapPin className="w-4 h-4 text-accent-cyan" />
+            Based in Berlin, Germany · Open to junior AI, ML, data and software roles
           </p>
           
           <div className="flex flex-wrap items-center gap-4 mt-4">

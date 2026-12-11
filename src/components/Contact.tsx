@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Mail, Linkedin, Github, MapPin, ExternalLink, Copy, Check } from 'lucide-react';
+import { Mail, Phone, Linkedin, Github, MapPin, ExternalLink, Copy, Check } from 'lucide-react';
 import SectionHeader from './SectionHeader';
 
 export default function Contact() {
@@ -9,7 +9,7 @@ export default function Contact() {
   const handleCopyEmail = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
-    navigator.clipboard.writeText('shreyashpatil269@gmail.com');
+    navigator.clipboard.writeText('shreyashpatil.de@gmail.com');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -19,10 +19,19 @@ export default function Contact() {
       id: 'email',
       icon: <Mail className="w-6 h-6" />,
       label: 'Email',
-      value: 'shreyashpatil269@gmail.com',
+      value: 'shreyashpatil.de@gmail.com',
       link: null,
       color: 'text-accent-cyan',
       bgColor: 'bg-accent-cyan/10'
+    },
+    {
+      id: 'phone',
+      icon: <Phone className="w-6 h-6" />,
+      label: 'Phone',
+      value: '+49 15567 779310',
+      link: 'tel:+4915567779310',
+      color: 'text-green-400',
+      bgColor: 'bg-green-400/10'
     },
     {
       id: 'linkedin',
@@ -46,7 +55,7 @@ export default function Contact() {
       id: 'location',
       icon: <MapPin className="w-6 h-6" />,
       label: 'Location',
-      value: 'Dublin, Ireland',
+      value: 'Berlin, Germany',
       link: null,
       color: 'text-red-400',
       bgColor: 'bg-red-400/10'
@@ -58,11 +67,11 @@ export default function Contact() {
       <div className="max-w-5xl mx-auto px-6 md:px-12">
         <SectionHeader 
           title="Let’s Connect"
-          subtitle="Open to AI/ML opportunities, collaborations, and interesting projects."
+          subtitle="Based in Berlin and open to junior AI, ML, data and software roles in Germany or remote."
           align="center"
         />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+        <div className="flex flex-wrap justify-center gap-6 mt-12">
           {contactInfo.map((item, index) => (
             <motion.div
               key={item.id}
@@ -70,7 +79,7 @@ export default function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="h-full"
+              className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]"
             >
               <div 
                 className={`glass-card p-6 rounded-2xl border border-white/10 flex flex-col items-center text-center group hover:border-white/30 transition-all duration-300 h-full relative ${item.link ? 'cursor-pointer' : ''}`}
@@ -92,7 +101,7 @@ export default function Contact() {
                 <div className="flex flex-col items-center gap-2 relative z-10 w-full overflow-hidden">
                   <p className="text-white font-medium text-sm whitespace-nowrap overflow-hidden text-ellipsis group-hover:text-accent-cyan transition-colors max-w-full">
                     {item.value}
-                    {item.link && item.id !== 'email' && <ExternalLink className="w-3 h-3 inline-block ml-1 opacity-0 group-hover:opacity-100 transition-opacity" />}
+                    {item.link && item.id !== 'email' && item.id !== 'phone' && <ExternalLink className="w-3 h-3 inline-block ml-1 opacity-0 group-hover:opacity-100 transition-opacity" />}
                   </p>
                   
                   {item.id === 'email' && (

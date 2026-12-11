@@ -5,8 +5,8 @@ import SectionHeader from './SectionHeader';
 export default function About() {
   const stats = [
     { label: 'Projects Completed', value: '10+' },
-    { label: 'Years Experience', value: '1' },
-    { label: 'Research Papers', value: '4' },
+    { label: 'Internships', value: '2' },
+    { label: 'Published Papers', value: '3' },
     { label: 'Research Reads', value: '2000+' },
   ];
 

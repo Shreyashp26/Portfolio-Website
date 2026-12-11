@@ -18,6 +18,20 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Wegweiser",
+    description:
+      "Built an agentic AI system to help international students navigate life in Germany, developed during the Hugging Face AI Agents Course. Deployed live on Hugging Face Spaces. Using smolagents CodeAgent architecture, the system autonomously selects across tools for bureaucracy guidance, German language coaching, translation, and checklist generation.",
+    tags: [
+      "Python",
+      "smolagents",
+      "Gradio",
+      "LLaMA",
+      "HuggingFace",
+      "Agentic AI"
+    ],
+    links: { github: "https://github.com/Shreyashp26/AI_Agent_Wegweiser" }
+  },
+  {
     title: "Deepfake Detection",
     description:
       "Developed a multimodal deepfake detection system using a hybrid CNN–LSTM architecture to analyze both facial video and audio signals. Trained on the FakeAVCeleb dataset, the model achieved 93% accuracy and F1-score. This project demonstrates the effectiveness of audio-visual fusion for media verification and cybersecurity applications.",
@@ -45,20 +59,6 @@ const projects: Project[] = [
       "Speech Recognition"
     ],
     links: { github: "https://github.com/Shreyashp26/Ni-Sparsh", paper: "https://drive.google.com/file/d/1qixV6X7M1hr2DqWzRN52R2tQIgWz4w3o/view" }
-  },
-  {
-    title: "Wegweiser",
-    description:
-      "Built an agentic AI system to help international students navigate life in Germany, developed during the Hugging Face AI Agents Course. Using smolagents CodeAgent architecture, the system autonomously selects across tools for bureaucracy guidance, German language coaching, translation, and checklist generation.",
-    tags: [
-      "Python",
-      "smolagents",
-      "Gradio",
-      "LLaMA",
-      "HuggingFace",
-      "Agentic AI"
-    ],
-    links: { github: "https://github.com/Shreyashp26/AI_Agent_Wegweiser" }
   },
   {
     title: "Vi-Sahay",
