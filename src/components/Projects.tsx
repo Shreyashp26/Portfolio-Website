@@ -18,6 +18,20 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Vi-Sahay 2.0",
+    description:
+      "Rebuilt my disaster-response coordination app as a Next.js web app: citizens report incidents, volunteers log in to a unit-scoped live dashboard with a map, chat and similar-report flagging, and reports are triaged by rules with an optional language model. Triage was measured on a small labelled set (type 97.5% dev, 93.3% held out). Runs locally with Docker support; not hosted, and the language-model paths were not run live.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind",
+      "SQLite",
+      "Leaflet",
+      "Docker"
+    ],
+    links: { github: "https://github.com/Shreyashp26/vi-sahay-v2" }
+  },
+  {
     title: "Germany Job Market Intelligence",
     description:
       "Built a data pipeline over German job postings: Arbeitnow API to DuckDB, dbt models with data tests, Dagster orchestration, and Streamlit dashboards for skill demand by city, level and role. Adds a local search over postings (keyword, vector and hybrid) measured on a 10-question test. A public counts-only dashboard is live. Limits: one job board and about a week of data.",
