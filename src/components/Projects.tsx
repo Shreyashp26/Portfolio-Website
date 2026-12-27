@@ -18,6 +18,21 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Daylight: Personal Daily Scheduler",
+    description:
+      "Built a full-stack daily planner with tasks, recurring series, conflict detection, weekly and monthly calendars and a weekly review. The backend is the single source of truth, covered by automated tests and CI, and it also runs as an MCP server so an AI assistant can plan the day through tools. Runs locally; not hosted.",
+    tags: [
+      "Python",
+      "FastAPI",
+      "MCP",
+      "SQLAlchemy",
+      "SQLite",
+      "Docker",
+      "pytest"
+    ],
+    links: { github: "https://github.com/Shreyashp26/personal-daily-scheduler" }
+  },
+  {
     title: "Vi-Sahay 2.0",
     description:
       "Rebuilt my disaster-response coordination app as a Next.js web app: citizens report incidents, volunteers log in to a unit-scoped live dashboard with a map, chat and similar-report flagging, and reports are triaged by rules with an optional language model. Triage was measured on a small labelled set (type 97.5% dev, 93.3% held out). Runs locally with Docker support; not hosted, and the language-model paths were not run live.",
