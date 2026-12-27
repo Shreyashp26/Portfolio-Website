@@ -18,6 +18,24 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Germany Job Market Intelligence",
+    description:
+      "Built a data pipeline over German job postings: Arbeitnow API to DuckDB, dbt models with data tests, Dagster orchestration, and Streamlit dashboards for skill demand by city, level and role. Adds a local search over postings (keyword, vector and hybrid) measured on a 10-question test. A public counts-only dashboard is live. Limits: one job board and about a week of data.",
+    tags: [
+      "Python",
+      "DuckDB",
+      "dbt",
+      "Dagster",
+      "Streamlit",
+      "Docker",
+      "GitHub Actions"
+    ],
+    links: {
+      github: "https://github.com/Shreyashp26/germany-job-market-intelligence",
+      demo: "https://germany-job-skills.streamlit.app"
+    }
+  },
+  {
     title: "Wegweiser",
     description:
       "Built an agentic AI system to help international students navigate life in Germany, developed during the Hugging Face AI Agents Course. Deployed live on Hugging Face Spaces. Using smolagents CodeAgent architecture, the system autonomously selects across tools for bureaucracy guidance, German language coaching, translation, and checklist generation.",
