@@ -18,6 +18,20 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "Rizzy",
+    description:
+      "Built a local desktop assistant in TypeScript with voice input, screen capture, reminders, web search and document help, shown through an animated 3D robot face. It asks before typing, pressing keys or closing apps, and never deletes files. Command understanding was measured on labelled phrases (97.4% held out) and covered by tests. Not yet run on a real Mac, and not hosted.",
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "Electron",
+      "React",
+      "Three.js",
+      "Whisper"
+    ],
+    links: { github: "https://github.com/Shreyashp26/ni-sparsh-v2" }
+  },
+  {
     title: "Daylight: Personal Daily Scheduler",
     description:
       "Built a full-stack daily planner with tasks, recurring series, conflict detection, weekly and monthly calendars and a weekly review. The backend is the single source of truth, covered by automated tests and CI, and it also runs as an MCP server so an AI assistant can plan the day through tools. Runs locally; not hosted.",
